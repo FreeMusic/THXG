@@ -1,0 +1,16 @@
+[1:v]scale=1920:140[p1];
+[0:v][p1]overlay=x=0:y=900:enable='between(t,1.5,13.5)'[v1];
+[2:v]scale=1920:140[p2];
+[v1][p2]overlay=x=0:y=900:enable='between(t,16.023,22.423)'[v2];
+[3:v]scale=1920:140[p3];
+[v2][p3]overlay=x=0:y=900:enable='between(t,22.623,29.023)'[v3];
+[4:v]scale=1920:140[p4];
+[v3][p4]overlay=x=0:y=900:enable='between(t,31.546,43.546)'[v4];
+[5:v]scale=1920:140[p5];
+[v4][p5]overlay=x=0:y=900:enable='between(t,46.569,58.569)'[v5];
+[6:v]scale=1920:140[p6];
+[v5][p6]overlay=x=0:y=900:enable='between(t,61.092,67.492)'[v6];
+[7:v]scale=1920:140[p7];
+[v6][p7]overlay=x=0:y=900:enable='between(t,67.692,74.092)'[v7];
+[8:v]scale=1920:140[p8];
+[v7][p8]overlay=x=0:y=900:enable='between(t,76.615,88.615)'[v8]

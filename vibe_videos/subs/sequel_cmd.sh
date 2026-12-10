@@ -1,0 +1,1 @@
+ffmpeg -y -loglevel error -i '桃花赴会_同愿_拼接v1.mp4' -i subs/sequel_01.png -i subs/sequel_02.png -i subs/sequel_03.png -i subs/sequel_04.png -i subs/sequel_05.png -i subs/sequel_06.png -i subs/sequel_07.png -i subs/sequel_08.png -filter_complex "$(cat subs/sequel_filter.txt)" -map '[v8]' -map 0:a -c:v libx264 -crf 18 -preset medium -pix_fmt yuv420p -c:a copy '桃花赴会_同愿_字幕v1.mp4'

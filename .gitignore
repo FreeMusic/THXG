@@ -1,0 +1,15 @@
+# 无关目录
+/Image/
+/TianYu/
+/Video/
+/weibo_ziwei/
+
+# 视频与音频（超 GitHub 单文件上限，留本地）
+*.mp4
+*.wav
+
+# 质检中间产物
+/vibe_videos/qc/
+
+# 系统杂项
+.DS_Store
